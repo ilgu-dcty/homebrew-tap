@@ -2,6 +2,7 @@
 # `brew` job in ilgu-dcty/DNax-SecureGateway-systems/.github/workflows/release.yml.
 # Installs the prebuilt release binary (no build-from-source needed).
 class DctSecureGw < Formula
+  disable! date: "2026-07-08", because: "source repo private; binaries not yet hosted publicly"
   desc "Team secrets wallet + agent policy gateway (keyless LLM keys via a local proxy)"
   homepage "https://github.com/ilgu-dcty/DNax-SecureGateway-systems"
   version "0.2.0"

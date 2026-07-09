@@ -2,10 +2,14 @@
 
 Homebrew tap for [dct-secure-gw](https://github.com/ilgu-dcty/DNax-SecureGateway-systems).
 
+**Status: on hold.** The source repo is private, so `brew install` (which
+downloads release assets anonymously) cannot fetch the binary. Until binaries
+are hosted publicly, install via the repo's `install.sh` (uses your GitHub CLI
+auth):
+
 ```sh
-brew install ilgu-dcty/tap/dct-secure-gw
+sh install.sh          # from a checkout of the main repo
 ```
 
-The formula installs the prebuilt release binary (no build from source, no macOS
-quarantine step). It is auto-updated on each release by the `brew` job in the
-main repo's release workflow.
+The formula here is kept as a template; it will be activated once release
+binaries are mirrored to a public location.
